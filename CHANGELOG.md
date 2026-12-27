@@ -17,4 +17,7 @@ All notable changes to this project are documented here. The format follows
 - CI that validates every battery and checks `index.json` is up to date.
 - A guide to adding a test battery, issue forms and a pull request template.
 
+### Fixed
+- build-index.mjs --check reports a missing index.json instead of crashing (#17).
+
 [Unreleased]: https://github.com/agentskillspro/serum-registry/commits/main
