@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows
 ## [Unreleased]
 
 ### Added
+- Tests for scripts/build-index.mjs, run in CI (#14).
 - Six domain test batteries for serum, 14 probes each: `legal`, `finance`,
   `medical`, `code-review`, `customer-support` and `data-extraction`.
 - A three-probe `demo` battery (v0.2.0) with general questions any model can
@@ -16,6 +17,9 @@ All notable changes to this project are documented here. The format follows
   `serum batteries list --remote` and `serum batteries pull <name>`.
 - CI that validates every battery and checks `index.json` is up to date.
 - A guide to adding a test battery, issue forms and a pull request template.
+
+### Changed
+- CI checks that a battery's version is SemVer (#15).
 
 ### Fixed
 - build-index.mjs --check reports a missing index.json instead of crashing (#17).
